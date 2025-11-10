@@ -1,0 +1,15 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 10 Nov 2025 17:28:06 at https://antra.framer.website/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://antra.framer.website/ -O1 "C:\Users\rekhi\Desktop\antra\antra" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:28:14	Error: 	"Bad Request" (400) at link https://framerusercontent.com/images/qVqzbHESxul2NYLbVxeE15bEixk.png?scale-down-to=512&width=1044&height=788%20512w,https://framerusercontent.com/images/qVqzbHESxul2NYLbVxeE15bEixk.png?scale-down-to=1024&width=1044&height=788%201024w,https://framerusercontent.com/images/qVqzbHESxul2NYLbVxeE15bEixk.png?width=1044&height=788%201044w (from https://antra.framer.website/)
+17:28:14	Error: 	"Bad Request" (400) at link https://framerusercontent.com/images/tmMzlVl2bdtyMa8T4xwpW7maN7Q.png?scale-down-to=512&width=973&height=708%20512w,https://framerusercontent.com/images/tmMzlVl2bdtyMa8T4xwpW7maN7Q.png?width=973&height=708%20973w (from https://antra.framer.website/)
+17:28:14	Error: 	"Bad Request" (400) at link https://framerusercontent.com/images/tmp1MZvBqhJFlli9cBlfLItsno.png?scale-down-to=512&width=981&height=699%20512w,https://framerusercontent.com/images/tmp1MZvBqhJFlli9cBlfLItsno.png?width=981&height=699%20981w (from https://antra.framer.website/)
+17:28:14	Error: 	"Bad Request" (400) at link https://framerusercontent.com/images/mkVGhN6OElQrEhxEB0q8LGo0zjc.png?scale-down-to=512&width=969&height=676%20512w,https://framerusercontent.com/images/mkVGhN6OElQrEhxEB0q8LGo0zjc.png?width=969&height=676%20969w (from https://antra.framer.website/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 8 seconds : 25 links scanned, 20 files written (5589111 bytes overall) [4972064 bytes received at 621508 bytes/sec], 708113 bytes transferred using HTTP compression in 3 files, ratio 8%, 5.0 requests per connection
+(4 errors, 0 warnings, 0 messages)
